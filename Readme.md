@@ -1,4 +1,4 @@
-# 🎓TryBe
+# 🎓TryBe - https://try-be-mu.vercel.app/home
 
 > **A modern college social & community platform — built to bring campus life into one place.**
 
